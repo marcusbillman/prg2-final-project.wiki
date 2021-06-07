@@ -33,5 +33,4 @@ Från början var Viewer min server och Remote var klienten, vilket innebar att 
 
 ## Sammanfattning
 
-> Här redovisar du dina slutsatser, erfarenheter och lärdomar. Reflektera över din produkt och dess/dina utvecklingsmöjligheter. Vad kan vidareutvecklas och finns det utrymme att bygga vidare på projektet.
-
+Det var ett lärorikt projekt med en halv-användbar slutprodukt. Jag lärde mig mer om nätverkskommunikation, att arbeta med flera trådar, att starta processer i Java samt att paketera program i JAR-format. Om jag skulle vidareutveckla projektet skulle jag låta Viewer skicka flera terminal-kommandon i samma session, samt låta Viewer ansluta igen efter att anslutningen stängts utan att behöva starta om Remote. Precis som jag har skrivit i tidigare post mortem så är jag nöjd med att detta känns som ett ganska "riktigt" program, särskilt med att det finns att ladda ner som JAR från en hemsida.
